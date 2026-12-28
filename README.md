@@ -198,13 +198,13 @@ All agents using this config share the same memory volume (`grantai-data`).
 
 ## Built By
 
-GrantAi is built by [Lawrence Grant](https://linkedin.com/in/lawrencegrant), founder of [SolonAI](https://solonai.com).
+GrantAi is a [SolonAI](https://solonai.com) product, designed by [Lawrence Grant](https://linkedin.com/in/lawrencegrant), inventor of a patent-pending system of record for AI agents.
 
-Background: Harvard, IBM, AI architecture and security work for Blackstone, Goldman Sachs, and Vanguard. Author of *Mergers and Acquisitions Cybersecurity: The Framework For Maximizing Value*.
+Background: Harvard, IBM, and Head of Information Security, Compliance and Privacy at Norm Ai. Author of *Mergers and Acquisitions Cybersecurity: The Framework for Maximizing Value*.
 
 ## Why We Built This
 
-Read the full case for deterministic memory: **[Your AI Has Amnesia. You're Paying. Blame the Architecture.](https://solonai.com/grantai/essay)**
+Read the full case for deterministic memory: **[Your AI Has Amnesia. You're Paying. Blame the Architecture.](https://solonai.com/research/ai-amnesia)**
 
 ## Documentation
 
